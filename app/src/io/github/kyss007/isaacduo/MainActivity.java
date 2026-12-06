@@ -29,9 +29,10 @@ public class MainActivity extends Activity {
     private static final String MOD_DIR = "mods/isaacduo";
     private static final String OLD_MOD_DIR = "mods/isaac_3ds_dualscreen"; // pre-rename versions
     private static final String LAUNCHER_DIR = "REPENTOGONLauncher";
-    /** Official REPENTOGON Linux recipe (Steam starts the launcher instead of the game) + our flags. */
+    /** Auto-launches isaacDuo's bottom screen + official REPENTOGON Linux recipe + our flags. */
     static final String LAUNCH_OPTION =
-        "echo \"%command% --luadebug --stealth-mode\" | sed 's|isaac-ng.exe|REPENTOGONLauncher/REPENTOGONLauncher.exe|' | sh";
+        "/system/bin/am broadcast --user 0 -n io.github.kyss007.isaacduo/.LaunchReceiver >/dev/null 2>&1; "
+        + "echo \"%command% --luadebug --stealth-mode\" | sed 's|isaac-ng.exe|REPENTOGONLauncher/REPENTOGONLauncher.exe|' | sh";
 
     private static WeakReference<MainActivity> current = new WeakReference<>(null);
     private TextView status;

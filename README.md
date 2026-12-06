@@ -16,9 +16,8 @@ A Nintendo 3DS-style dual-screen setup for **The Binding of Isaac: Repentance / 
 2. Open **isaacDuo**, allow **Overlay** and **Files**, then tap **Install / Update Isaac Mod**.
 3. Tap **Copy Launch Option** and paste it into Droid Deck → Steam → Isaac → Properties → **Launch Options**.
 4. Start Isaac. The first start shows the REPENTOGON setup once; click **Next** until it finishes.
-5. Open **isaacDuo** and tap **Launch Bottom Screen**.
 
-The bottom screen closes by itself when you quit Isaac.
+The bottom screen opens automatically when you start Isaac and closes by itself when you quit. (You can also open or close it manually from **isaacDuo**.)
 
 Optional: install [External Item Descriptions](https://steamcommunity.com/sharedfiles/filedetails/?id=836319872)
 for full, colored item descriptions.
