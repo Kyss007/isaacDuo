@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+    <name>isaacDuo</name>
+    <directory>isaacduo</directory>
+    <description>Nintendo 3DS-style dual-screen layout for dual-screen handhelds such as the Retroid Pocket Duo.
+
+Top screen: hearts, pickup/floor streaks, and floor + run time while holding Map.
+Bottom screen: minimap, pickups, touch-to-use active/pocket items, hold-to-drop, stats and item descriptions, shown by the isaacDuo Android app.
+
+Requires --luadebug in the launch options (the mod talks to the app over a local network socket).</description>
+    <version>1.0</version>
+    <visibility>Private</visibility>
+    <tag id="Lua"/>
+    <tag id="Graphics"/>
+</metadata>
