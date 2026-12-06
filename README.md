@@ -10,6 +10,13 @@ A Nintendo 3DS-style dual-screen setup for **The Binding of Isaac: Repentance / 
 > **Made with AI.** The code in this project was written by an AI assistant (Claude, by Anthropic),
 > directed and tested on real hardware by me.
 
+## Screenshots
+
+| | |
+|---|---|
+| ![Cellar I boss fight with 2x2, L-room and narrow corridor map](screenshots/cellar-boss.png) | ![Flooded Caves II with L-room, Secret Room and full D6](screenshots/flooded-caves.png) |
+| ![Caves I boss fight with Found HUD and Planetarium chance](screenshots/caves-boss.png) | ![Character select and bottom-screen menu mode](screenshots/menu.png) |
+
 ## Install
 
 1. Download **`isaacDuo.apk`** from [Releases](../../releases/latest) and install it.
